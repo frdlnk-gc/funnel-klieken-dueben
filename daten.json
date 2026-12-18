@@ -1,0 +1,126 @@
+{
+ "firma": "Agrarservice Klieken-Düben",
+ "stelle": "Maschinenführer (m/w/d)",
+ "ort": "Coswig (Anhalt)",
+ "plz": "06869",
+ "branche": "landwirtschaft",
+ "stelle_id": 1582,
+ "farbe_primary": "#1E6A32",
+ "farbe_secondary": "#E0A818",
+ "region_badge": "Coswig (Anhalt) & Umgebung",
+ "benefit_top": "Übertarifliche Bezahlung",
+ "benefits": [
+  "Übertarifliche Bezahlung",
+  "Sicherer Arbeitsplatz, unbefristet in Vollzeit",
+  "Moderne Landtechnik",
+  "Mitarbeit in einem vielseitigen landwirtschaftlichen Betriebsverbund",
+  "Abwechslungsreiche und verantwortungsvolle Tätigkeiten mit viel Eigenverantwortung",
+  "Eingespieltes Team mit kurzen Wegen",
+  "Flache Hierarchien und freundliches Arbeitsklima"
+ ],
+ "aufgaben": [
+  "Du bedienst Drill- und Sämaschinen",
+  "Du bringst Düngemittel aus",
+  "Du führst Bodenbearbeitungsmaßnahmen durch",
+  "Du gehst verantwortungsvoll mit landwirtschaftlichen Maschinen und Geräten um",
+  "Du bist auf unterschiedlichsten Standorten im Einsatz, von der Elbaue bis in den Fläming"
+ ],
+ "anforderung": "Du hast eine abgeschlossene landwirtschaftliche Ausbildung und den Führerschein der Klasse T. Du bist mit Leidenschaft auf dem Acker unterwegs, fühlst dich auf modernen Landmaschinen zu Hause und arbeitest teamfähig, zuverlässig und selbstständig.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Landwirtschaftliche Ausbildung",
+   "icon": "🌾",
+   "qualifikationen": [
+    {
+     "label": "Meister / Techniker",
+     "icon": "🏅"
+    },
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Erfahrung als Maschinenführer",
+   "icon": "🚜",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Erfahrung",
+     "icon": "📈"
+    },
+    {
+     "label": "Unter 2 Jahre Erfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse T",
+   "icon": "🚜"
+  },
+  {
+   "label": "Nur Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "2010",
+    "label": "gegründet"
+   }
+  ],
+  "text": "Die Agrarservice Klieken-Düben GmbH aus Coswig (Anhalt) besteht seit 2010. Im vielseitigen landwirtschaftlichen Betriebsverbund kümmert sich das eingespielte Team mit moderner Landtechnik um Aussaat, Düngung und Bodenbearbeitung, auf unterschiedlichsten Standorten von der Elbaue bis in den Fläming."
+ },
+ "kunde_tab": "156 Agrarservice Klieken-Dueben",
+ "quelle": "https://klieken-dueben.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-bodenbearbeitung.jpg",
+ "bilder": [
+  "img/portal/lp-01-drillmaschine.jpg",
+  "img/portal/lp-02-pflanzenschutz-raps.jpg",
+  "img/portal/lp-03-maehdrescher.jpg",
+  "img/portal/lp-04-betrieb-luftbild.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Coswig/Anhalt (06869)"
+ },
+ "meta_geo": [
+  "Buroer Weg 26a, 06869 Coswig (Anhalt)"
+ ]
+}
